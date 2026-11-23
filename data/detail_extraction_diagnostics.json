@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-16T06:22:12+00:00",
+  "generated_at": "2026-11-23T07:30:54+00:00",
   "render_mode": "auto",
   "sources": {
     "spacex_official_launches": {
       "candidate_count": 1,
       "details": [
         {
-          "canonical_url": "https://www.spacex.com/launches/ussf317",
-          "checked_at": "2026-11-16T06:21:56+00:00",
+          "canonical_url": "https://www.spacex.com/launches/ussf266",
+          "checked_at": "2026-11-23T07:30:38+00:00",
           "current_run_data_reused": false,
           "discovery_method": "rendered_dom",
           "error_type": null,
           "final_method": "rendered",
           "final_status": "success",
-          "record_id": "fd1a62c67d5b9d49",
+          "record_id": "1b185d472af73a0b",
           "render": {
             "attempted": true,
             "date_found": false,
-            "dom_length": 54705,
+            "dom_length": 54790,
             "evidence_length": 305,
             "final_host": "www.spacex.com",
             "navigation_status": "success",
@@ -55,7 +55,7 @@
       "details": [
         {
           "canonical_url": "https://starlink.com/updates/space-safety",
-          "checked_at": "2026-11-16T06:21:15+00:00",
+          "checked_at": "2026-11-23T07:29:56+00:00",
           "current_run_data_reused": false,
           "discovery_method": "rendered_dom",
           "error_type": null,
@@ -65,7 +65,7 @@
           "render": {
             "attempted": true,
             "date_found": true,
-            "dom_length": 222444,
+            "dom_length": 222159,
             "evidence_length": 1200,
             "final_host": "starlink.com",
             "navigation_status": "success",
@@ -78,7 +78,7 @@
             "date_found": false,
             "evidence_length": 0,
             "final_host": "starlink.com",
-            "html_length": 37392,
+            "html_length": 37728,
             "http_status": 200,
             "parse_status": "javascript_shell",
             "parser_warning_types": [],
@@ -88,7 +88,7 @@
         },
         {
           "canonical_url": "https://starlink.com/updates/starlink-version-3-satellites",
-          "checked_at": "2026-11-16T06:21:15+00:00",
+          "checked_at": "2026-11-23T07:29:56+00:00",
           "current_run_data_reused": false,
           "discovery_method": "rendered_dom",
           "error_type": null,
@@ -98,7 +98,7 @@
           "render": {
             "attempted": true,
             "date_found": false,
-            "dom_length": 212696,
+            "dom_length": 212476,
             "evidence_length": 573,
             "final_host": "starlink.com",
             "navigation_status": "success",
@@ -111,7 +111,7 @@
             "date_found": false,
             "evidence_length": 0,
             "final_host": "starlink.com",
-            "html_length": 37392,
+            "html_length": 37728,
             "http_status": 200,
             "parse_status": "javascript_shell",
             "parser_warning_types": [],
@@ -121,7 +121,7 @@
         },
         {
           "canonical_url": "https://starlink.com/updates/stargaze",
-          "checked_at": "2026-11-16T06:21:15+00:00",
+          "checked_at": "2026-11-23T07:29:56+00:00",
           "current_run_data_reused": false,
           "discovery_method": "rendered_dom",
           "error_type": null,
@@ -131,7 +131,7 @@
           "render": {
             "attempted": true,
             "date_found": false,
-            "dom_length": 210358,
+            "dom_length": 210075,
             "evidence_length": 86,
             "final_host": "starlink.com",
             "navigation_status": "success",
@@ -144,7 +144,7 @@
             "date_found": false,
             "evidence_length": 0,
             "final_host": "starlink.com",
-            "html_length": 37392,
+            "html_length": 37728,
             "http_status": 200,
             "parse_status": "javascript_shell",
             "parser_warning_types": [],
@@ -154,7 +154,7 @@
         },
         {
           "canonical_url": "https://starlink.com/updates/space-safety-web-interface",
-          "checked_at": "2026-11-16T06:21:15+00:00",
+          "checked_at": "2026-11-23T07:29:56+00:00",
           "current_run_data_reused": false,
           "discovery_method": "rendered_dom",
           "error_type": null,
@@ -164,7 +164,7 @@
           "render": {
             "attempted": true,
             "date_found": false,
-            "dom_length": 209719,
+            "dom_length": 209301,
             "evidence_length": 942,
             "final_host": "starlink.com",
             "navigation_status": "success",
@@ -177,7 +177,7 @@
             "date_found": false,
             "evidence_length": 0,
             "final_host": "starlink.com",
-            "html_length": 37392,
+            "html_length": 37728,
             "http_status": 200,
             "parse_status": "javascript_shell",
             "parser_warning_types": [],
@@ -187,7 +187,7 @@
         },
         {
           "canonical_url": "https://starlink.com/updates/starlink-beam-switching",
-          "checked_at": "2026-11-16T06:21:15+00:00",
+          "checked_at": "2026-11-23T07:29:56+00:00",
           "current_run_data_reused": false,
           "discovery_method": "rendered_dom",
           "error_type": null,
@@ -197,7 +197,7 @@
           "render": {
             "attempted": true,
             "date_found": false,
-            "dom_length": 208016,
+            "dom_length": 207732,
             "evidence_length": 1200,
             "final_host": "starlink.com",
             "navigation_status": "success",
@@ -210,7 +210,7 @@
             "date_found": false,
             "evidence_length": 0,
             "final_host": "starlink.com",
-            "html_length": 37392,
+            "html_length": 37728,
             "http_status": 200,
             "parse_status": "javascript_shell",
             "parser_warning_types": [],
@@ -220,7 +220,7 @@
         },
         {
           "canonical_url": "https://starlink.com/updates/network-update",
-          "checked_at": "2026-11-16T06:21:15+00:00",
+          "checked_at": "2026-11-23T07:29:56+00:00",
           "current_run_data_reused": false,
           "discovery_method": "rendered_dom",
           "error_type": null,
@@ -230,7 +230,7 @@
           "render": {
             "attempted": true,
             "date_found": false,
-            "dom_length": 214733,
+            "dom_length": 214450,
             "evidence_length": 1141,
             "final_host": "starlink.com",
             "navigation_status": "success",
@@ -243,7 +243,7 @@
             "date_found": false,
             "evidence_length": 0,
             "final_host": "starlink.com",
-            "html_length": 37392,
+            "html_length": 37728,
             "http_status": 200,
             "parse_status": "javascript_shell",
             "parser_warning_types": [],
