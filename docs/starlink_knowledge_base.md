@@ -33,8 +33,8 @@
 
 | 来源 | 最近检查时间 | 可达性 | 页面变化状态 | 最近变化时间 | 当前状态 |
 |---|---|---|---|---|---|
-| Starlink Official Updates | 2026-11-23T07:29:56+00:00 | reachable | unchanged | 2026-08-24T01:56:26+00:00 | 正常 |
-| SpaceX Official Launches | 2026-11-23T07:30:38+00:00 | reachable | unchanged | 2026-06-17T18:23:48+08:00 | 正常 |
+| Starlink Official Updates | 2026-11-30T08:10:14+00:00 | reachable | unchanged | 2026-08-24T01:56:26+00:00 | 正常 |
+| SpaceX Official Launches | 2026-11-30T08:10:56+00:00 | reachable | unchanged | 2026-06-17T18:23:48+08:00 | 正常 |
 
 ## 来源解析质量诊断
 
@@ -155,8 +155,8 @@
 
 ## 最近一次自动化运行记录
 
-- 运行时间：2026-11-23 07:29:56 UTC+0000
-- ISO 周编号：2026-W48
+- 运行时间：2026-11-30 08:10:14 UTC+0000
+- ISO 周编号：2026-W49
 - 执行环境：Linux 7.0.0-1020-azure
 - Python 版本：3.11.18
 - 输出模式：dual
@@ -164,9 +164,9 @@
 - 报告生成时邮件状态：pending_at_render_time
 - 是否执行真实来源采集：是
 - 是否生成解析质量诊断：是
-- 总结版文档：weekly/2026-W48-summary.md
-- 明细版文档：weekly/2026-W48-details.md
-- 兼容索引文档：weekly/2026-W48.md
+- 总结版文档：weekly/2026-W49-summary.md
+- 明细版文档：weekly/2026-W49-details.md
+- 兼容索引文档：weekly/2026-W49.md
 - 周报总索引：weekly/index.md
 - 周报 manifest：data/weekly_manifest.json
 - 运行历史：data/run_history.jsonl
@@ -181,8 +181,8 @@
 - LLM Provider：deepseek
 - LLM 模型：deepseek-v4-flash
 - LLM 摘要状态：api_error
-- LLM 输入记录（去重前 / 后）：30 / 28
-- LLM 唯一来源 URL：28
+- LLM 输入记录（去重前 / 后）：31 / 29
+- LLM 唯一来源 URL：29
 - LLM Total tokens：unknown
-- LLM API 调用耗时：1050.87 ms
+- LLM API 调用耗时：836.62 ms
 

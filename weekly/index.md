@@ -6,6 +6,7 @@
 
 | ISO 周编号 | 总结版 | 明细版 | 兼容索引 | 最近运行时间 | 来源数 | 新增 | 变化 | 未变化 | 主导解析质量 |
 |---|---|---|---|---|---:|---:|---:|---:|---|
+| 2026-W49 | [summary](./2026-W49-summary.md) | [details](./2026-W49-details.md) | [index](./2026-W49.md) | 2026-11-30T08:10:14+00:00 | 2 | 1 | 0 | 6 | medium |
 | 2026-W48 | [summary](./2026-W48-summary.md) | [details](./2026-W48-details.md) | [index](./2026-W48.md) | 2026-11-23T07:29:56+00:00 | 2 | 1 | 0 | 6 | medium |
 | 2026-W47 | [summary](./2026-W47-summary.md) | [details](./2026-W47-details.md) | [index](./2026-W47.md) | 2026-11-16T06:21:15+00:00 | 2 | 1 | 0 | 6 | medium |
 | 2026-W46 | [summary](./2026-W46-summary.md) | [details](./2026-W46-details.md) | [index](./2026-W46.md) | 2026-11-09T06:18:41+00:00 | 2 | 1 | 0 | 6 | medium |
